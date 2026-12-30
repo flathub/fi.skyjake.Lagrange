@@ -31,8 +31,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/skyjake/lagrange",
-                    "tag": "v2.0.6",
-                    "commit": "8b1ddbf0eca37afa2aa8d1af1145b238ad32de78",
+                    "tag": "v2.0.7",
+                    "commit": "4218d809581cab10f7ddecb66826b091b53498ae",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d+.]+)(?:\\-\\d+)?$"
